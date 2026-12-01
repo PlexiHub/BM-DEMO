@@ -1,0 +1,110 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--theme-font, "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif);
+  --font-hand: "Kalam", Georgia, cursive;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-navy: #132B47;
+  --color-navy-muted: #2B4C6F;
+  --color-teal-brand: #0C7C7B;
+  --color-teal-dark: #096463;
+  --color-teal-light: #4CC0C0;
+  --color-mint-soft: #E5F8EF;
+  --color-mint-tag: #E2F6EA;
+  --color-mint-text: #156A40;
+}
+
+:root {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-hand: "Kalam", Georgia, cursive;
+  --color-navy: #132B47;
+  --color-navy-muted: #2B4C6F;
+  --color-teal-brand: #0C7C7B;
+  --color-teal-dark: #096463;
+  --color-teal-light: #4CC0C0;
+  --color-mint-soft: #E5F8EF;
+  --color-mint-tag: #E2F6EA;
+  --color-mint-text: #156A40;
+
+  /* Live Zustand-driven theme tokens (no dreary grays) */
+  --theme-primary: #0A5E61;
+  --theme-primary-dark: #084B4E;
+  --theme-accent: #0C7C7B;
+  --theme-bg: #F2F9F7;
+  --theme-surface: #FFFFFF;
+  --theme-tint: color-mix(in srgb, var(--theme-primary) 7%, white);
+  --theme-tint-strong: color-mix(in srgb, var(--theme-primary) 13%, white);
+  --theme-border: #C9E1DC;
+  --theme-border-soft: color-mix(in srgb, var(--theme-primary) 12%, white);
+  --theme-text: #132B47;
+  --theme-text-muted: #2B4C6F;
+  --theme-danger: #DC2626;
+  --theme-danger-dark: #B91C1C;
+  --theme-font: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --theme-radius: 10px;
+  --theme-card-radius: 12px;
+}
+
+@layer base {
+  html,
+  body {
+    max-width: 100%;
+    overflow-x: clip;
+  }
+
+  * {
+    border-color: var(--theme-border);
+  }
+
+  body {
+    font-family: var(--theme-font);
+    background-color: var(--theme-bg);
+    color: var(--theme-text);
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.font-hand {
+  font-family: var(--font-hand);
+}
+
+.theme-card {
+  background-color: var(--theme-surface);
+  border: 1px solid var(--theme-border);
+  border-radius: var(--theme-card-radius);
+}
+
+.theme-tint-bg {
+  background-color: var(--theme-tint);
+}
+
+.theme-sidebar {
+  background-color: var(--theme-primary);
+  color: #FFFFFF;
+}
+
+.calendar-break-pattern {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(10, 94, 97, 0.06),
+    rgba(10, 94, 97, 0.06) 6px,
+    transparent 6px,
+    transparent 12px
+  );
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

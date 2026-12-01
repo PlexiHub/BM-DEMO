@@ -1,0 +1,6 @@
+{
+  "name": "Blooming Mind — Therapy Center Management",
+  "description": "Phase 1 clinic operations, therapist scheduling, client management, and appointment booking system for Blooming Mind Therapy & Wellness Center Ltd.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
